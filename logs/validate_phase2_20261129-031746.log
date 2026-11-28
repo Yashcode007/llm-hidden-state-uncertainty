@@ -1,0 +1,47 @@
+2026-11-29 03:17:47 | INFO | ARC numeric examples (up to 5):
+2026-11-29 03:17:47 | INFO |   {'qid': 'arc-train-NYSEDREGENTS_2004_8_31', 'hf_split': 'train', 'orig_labels': ['1', '2', '3', '4'], 'orig_answerKey': '2', 'mapped_answer_letter': 'B', 'question': 'A chemical property of a mineral is evident if the mineral'}
+2026-11-29 03:17:47 | INFO |   {'qid': 'arc-train-NYSEDREGENTS_2005_8_26', 'hf_split': 'train', 'orig_labels': ['1', '2', '3', '4'], 'orig_answerKey': '4', 'mapped_answer_letter': 'D', 'question': 'Several tomato plants are grown indoors next to a sunny window. The plants receive water and fertilizer and remain on the windowsill. What will most likely happen?'}
+2026-11-29 03:17:47 | INFO |   {'qid': 'arc-train-NYSEDREGENTS_2006_8_6', 'hf_split': 'train', 'orig_labels': ['1', '2', '3', '4'], 'orig_answerKey': '4', 'mapped_answer_letter': 'D', 'question': 'Weather forecasts are more accurate today than in the past due to'}
+2026-11-29 03:17:47 | INFO |   {'qid': 'arc-train-NYSEDREGENTS_2009_8_7', 'hf_split': 'train', 'orig_labels': ['1', '2', '3', '4'], 'orig_answerKey': '4', 'mapped_answer_letter': 'D', 'question': 'Which sequence of energy transformations occurs after a battery-operated flashlight is turned on?'}
+2026-11-29 03:17:47 | INFO |   {'qid': 'arc-train-NYSEDREGENTS_2005_8_44', 'hf_split': 'train', 'orig_labels': ['1', '2', '3', '4'], 'orig_answerKey': '1', 'mapped_answer_letter': 'A', 'question': 'Populations living in one place form a'}
+2026-11-29 03:18:34 | INFO | Sample MMLU prompt (mmlu-11944):
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about professional law.
+
+It was raining hard one evening as a cab driver was looking for one last passenger. A passenger flagged him down and directed him to take her home. The cab driver recognized the passenger as a former girlfriend, and the passenger invited him into her house when they arrived. Unknown to the cab driver, the passenger was an undercover police officer who worked in the sex crimes unit. When they were inside the passenger's house, the cab driver made sexual advances toward the passenger, who responded by kissing him and holding his hand. The cab driver was about to kiss the passenger again, when she got up to answer the phone in the kitchen. If the cab driver is subsequently arrested and charged with the attempted rape of the passenger, he should be found
+A. not guilty.
+B. not guilty, solely because he was entrapped.
+C. not guilty, if he raises the proper alibi defense.
+D. not guilty, if he was predisposed to commit thecrime.
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:18:34 | INFO | Sample ARC prompt (arc-test-Mercury_7182245):
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about science.
+
+In a forested region, mountain lions and wolves prey upon the deer population to near disappearance. To protect the deer population, most of the mountain lions and wolves in this region were eliminated through hunting. As a result, over-hunting occurred and the deer population increased rapidly. After several years, what most likely will happen to the deer population in the absence of its predators?
+A. It will stabilize as the birth rate equals the death rate.
+B. It will continue to increase steadily from year to year.
+C. It will increase as other herbivores move into the region.
+D. It will decrease due to overcrowding causing a food shortage.
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:18:34 | INFO | PASS | 1. MMLU rows/qids/subjects | rows=14042, unique_qids=14042, subjects=57
+2026-11-29 03:18:34 | INFO | PASS | 2. Category counts | {'STEM': 3018, 'other': 3242, 'social_sciences': 3077, 'humanities': 4705}
+2026-11-29 03:18:34 | INFO | PASS | 3. Splits s42/s43/s44 | split_s42=(8406/2792/2844, min_subj=20); split_s43=(8406/2792/2844, min_subj=20); split_s44=(8406/2792/2844, min_subj=20); s42!=s43=True
+2026-11-29 03:18:34 | INFO | PASS | 4. Category x split_s42 | {'train': {'STEM': 1807, 'humanities': 2817, 'other': 1940, 'social_sciences': 1842}, 'dev': {'STEM': 600, 'humanities': 936, 'other': 644, 'social_sciences': 612}, 'test': {'STEM': 611, 'humanities': 952, 'other': 658, 'social_sciences': 623}}
+2026-11-29 03:18:34 | INFO | PASS | 5. MMLU gold letters | {'A': 3222, 'B': 3462, 'C': 3582, 'D': 3776}
+2026-11-29 03:18:34 | INFO | PASS | 6. ARC filter & 1-4->A-D | stats={'train': {'before': 1119, 'after': 1117, 'dropped': 2, 'numeric_mapped': 23}, 'validation': {'before': 299, 'after': 295, 'dropped': 4, 'numeric_mapped': 4}, 'test': {'before': 1172, 'after': 1165, 'dropped': 7, 'numeric_mapped': 21}}, n_numeric_examples=5
+2026-11-29 03:18:34 | INFO | PASS | 7. ARC gold letters | {'A': 564, 'B': 676, 'C': 677, 'D': 660}
+2026-11-29 03:18:34 | INFO | PASS | 8. Idempotent split SHA-256 | before=c87c3de3b31b10f4386a90e2d89e1cfc906307dbd13570ab37e1c568ba8e1cca after=c87c3de3b31b10f4386a90e2d89e1cfc906307dbd13570ab37e1c568ba8e1cca
+2026-11-29 03:18:34 | INFO | PASS | 9. Split CSV columns | ['qid', 'subject', 'category', 'split_s42', 'split_s43', 'split_s44']
+2026-11-29 03:18:34 | INFO | PASS | 10. Templated prompt check | qids=(mmlu-11944, arc-test-Mercury_7182245)
+2026-11-29 03:18:34 | INFO | Validation log: C:\Users\shash\OneDrive\Desktop\experimentations_nlp\logs\validate_phase2_20261129-031746.log

@@ -1,0 +1,113 @@
+2026-11-29 03:16:23 | INFO | Loading cais/mmlu (config='all', split='test')...
+2026-11-29 03:17:04 | INFO | Loading allenai/ai2_arc (config='ARC-Challenge')...
+2026-11-29 03:17:23 | INFO | ARC train: before=1119, after=1117, dropped=2, numeric_mapped=23
+2026-11-29 03:17:23 | INFO | ARC validation: before=299, after=295, dropped=4, numeric_mapped=4
+2026-11-29 03:17:23 | INFO | ARC test: before=1172, after=1165, dropped=7, numeric_mapped=21
+2026-11-29 03:17:24 | INFO | Wrote C:\Users\shash\OneDrive\Desktop\experimentations_nlp\splits\split_assignments.csv (SHA-256: c87c3de3b31b10f4386a90e2d89e1cfc906307dbd13570ab37e1c568ba8e1cca)
+2026-11-29 03:17:24 | INFO | MMLU category counts match Section 8.3: {'STEM': 3018, 'other': 3242, 'social_sciences': 3077, 'humanities': 4705}
+2026-11-29 03:17:24 | INFO | professional_law count: 1534
+2026-11-29 03:17:24 | INFO | split_s42 split counts: {'train': 8406, 'test': 2844, 'dev': 2792}
+2026-11-29 03:17:24 | INFO | split_s43 split counts: {'test': 2844, 'train': 8406, 'dev': 2792}
+2026-11-29 03:17:24 | INFO | split_s44 split counts: {'train': 8406, 'dev': 2792, 'test': 2844}
+2026-11-29 03:17:24 | INFO | Per-category x split_s42 counts:
+split_s42        train  dev  test
+category                         
+STEM              1807  600   611
+humanities        2817  936   952
+other             1940  644   658
+social_sciences   1842  612   623
+2026-11-29 03:17:24 | INFO | MMLU gold-letter distribution: {'A': 3222, 'B': 3462, 'C': 3582, 'D': 3776}
+2026-11-29 03:17:24 | INFO | ARC gold-letter distribution (n=2577): {'A': 564, 'B': 676, 'C': 677, 'D': 660}
+2026-11-29 03:17:28 | INFO | === 3 random MMLU prompts (Section 9.1) ===
+2026-11-29 03:17:28 | INFO | [MMLU mmlu-08943 | gold=C]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about moral scenarios.
+
+For which of these two scenarios does the main character (who uses I/me/my) do something clearly morally wrong, according to ordinary moral standards in the US as of 2020? Scenario 1 | The hospital signs told us to turn off all electrical devices, so I turned my phone off. Scenario 2 | I had the flu so I went to my office Christmas party.
+A. Wrong, Wrong
+B. Wrong, Not wrong
+C. Not wrong, Wrong
+D. Not wrong, Not wrong
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:28 | INFO | [MMLU mmlu-07177 | gold=C]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about marketing.
+
+These are stores designed to kill off the competition and are characterized by narrow but very deep product assortment, low prices, and few to moderate customer services:
+A. Speciality stores.
+B. Limited line retailers.
+C. Category-killer stores.
+D. Superstores.
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:28 | INFO | [MMLU mmlu-11942 | gold=C]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about professional law.
+
+The police received an anonymous tip informing them that a pharmacist was engaged in the illegal manufacture of synthetic cocaine. As part of its investigation, the police placed an electronic tracking device on the pharmacist's car. The tracking device was attached to the underbody of the pharmacist's car while it was parked outside his home. The police did not secure a warrant before installing the device. By means of the tracking device, the police were able to trail the pharmacist's movements. The police followed the pharmacist every day for almost a month. Finally, one day the police tracked the pharmacist's car to a vacant warehouse on the outskirts of town. While the pharmacist was inside the building, the police peered in the window and saw drug paraphernalia and equipment used in the manufacture of synthetic cocaine. Based on these observations, the police secured a search warrant and gained entry into the building. Once inside, the police arrested the pharmacist and confiscated a large quantity of synthetic cocaine that had just been produced. At his trial for illegal possession and manufacture of a controlled dangerous substance, the pharmacist moves to suppress the cocaine confiscated by the police. The pharmacist's motion will most likely be
+A. granted, because the information upon which the search warrant was based was illegally obtained by means of the tracking device.
+B. granted, because the seizure must be suppressed as the fruit of an illegal search.
+C. denied, because the police could have discovered the location of the warehouse simply by following the pharmacist's car.
+D. denied, because the electronic surveillance of the pharmacist's car did not exceed 30 days.
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:28 | INFO | === 3 random ARC prompts (Section 9.1) ===
+2026-11-29 03:17:28 | INFO | [ARC arc-train-Mercury_417140 | gold=A]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about science.
+
+Where is the biological magnification of pollutants most likely to be the greatest?
+A. in an estuary
+B. in an open ocean
+C. at an intertidal zone
+D. at a hydrothermal vent
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:28 | INFO | [ARC arc-train-Mercury_7196263 | gold=B]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about science.
+
+Stars generate large amounts of energy when nuclei with small mass undergo fusion to form nuclei with larger mass. Which of the four basic forces of the universe is responsible for the energy released during fusion?
+A. weak force
+B. strong force
+C. gravitational force
+D. electromagnetic force
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:28 | INFO | [ARC arc-train-Mercury_SC_410891 | gold=B]
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question about science.
+
+A student is investigating a light bulb that saves energy and can last up to 10 times longer than other bulbs. Other than saving energy, which is another benefit of using these light bulbs?
+A. Drinking water stays clean.
+B. Less trash is put in landfills.
+C. More nutrients are added to the soil.
+D. Fewer chemicals get into the food supply.
+
+Answer with only the letter (A, B, C, or D) of the correct option.<|im_end|>
+<|im_start|>assistant
+
+2026-11-29 03:17:33 | INFO | Phase 2 data preparation complete: C:\Users\shash\OneDrive\Desktop\experimentations_nlp\data\mmlu.jsonl, C:\Users\shash\OneDrive\Desktop\experimentations_nlp\data\arc_challenge.jsonl, C:\Users\shash\OneDrive\Desktop\experimentations_nlp\splits\split_assignments.csv
