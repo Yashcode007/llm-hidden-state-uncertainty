@@ -1,0 +1,27 @@
+2026-11-29 02:51:59 | INFO | Downloading tokenizers for Qwen/Qwen2.5-1.5B-Instruct and Qwen/Qwen2.5-0.5B-Instruct...
+2026-11-29 02:52:07 | INFO | Downloading and loading Qwen/Qwen2.5-1.5B-Instruct in torch.bfloat16...
+2026-11-29 03:02:35 | INFO | Disk has >= 15 GB free; pre-downloading Qwen/Qwen2.5-0.5B-Instruct weights...
+2026-11-29 03:05:46 | INFO | 
+=== CS 388 Topic 4B Environment Report ===
+python: 3.11.9
+torch: 2.6.0+cu124
+cuda_available: True
+gpu_name: NVIDIA GeForce RTX 4050 Laptop GPU
+total_vram_gb: 6.0
+bf16_supported: True
+chosen_dtype: torch.bfloat16
+transformers: 5.24.1
+datasets: 5.2.0
+sklearn: 1.9.1
+project_dir: C:\Users\shash\OneDrive\Desktop\experimentations_nlp
+project_free_gb: 88.89
+hf_home: C:\hf_cache
+hf_home_free_gb: 88.89
+q15_test_prompt: What is 2+2? Answer with a number.
+q15_test_output: 4
+q15_peak_vram_gb: 2.886
+q15_num_hidden_layers: 28
+q15_hidden_size: 1536
+q05_downloaded: true (layers=24, hidden_size=896)
+
+2026-11-29 03:05:46 | INFO | Wrote C:\Users\shash\OneDrive\Desktop\experimentations_nlp\env_report.txt and log C:\Users\shash\OneDrive\Desktop\experimentations_nlp\logs\validate_phase1_20261129-025159.log

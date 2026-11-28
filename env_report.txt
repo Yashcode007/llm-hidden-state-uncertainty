@@ -1,0 +1,21 @@
+=== CS 388 Topic 4B Environment Report ===
+python: 3.11.9
+torch: 2.6.0+cu124
+cuda_available: True
+gpu_name: NVIDIA GeForce RTX 4050 Laptop GPU
+total_vram_gb: 6.0
+bf16_supported: True
+chosen_dtype: torch.bfloat16
+transformers: 5.24.1
+datasets: 5.2.0
+sklearn: 1.9.1
+project_dir: C:\Users\shash\OneDrive\Desktop\experimentations_nlp
+project_free_gb: 88.89
+hf_home: C:\hf_cache
+hf_home_free_gb: 88.89
+q15_test_prompt: What is 2+2? Answer with a number.
+q15_test_output: 4
+q15_peak_vram_gb: 2.886
+q15_num_hidden_layers: 28
+q15_hidden_size: 1536
+q05_downloaded: true (layers=24, hidden_size=896)
