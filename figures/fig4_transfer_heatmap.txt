@@ -1,0 +1,1 @@
+4x4 category transfer heatmaps for q15 with equalized training size n_train=1807 per source category (n_test=2,844 total across the 4 test categories). (a) Probe test AUROC; (b) Probe AUROC minus Token probability AUROC. Source: results/q15/transfer_matrix_s42.csv.

@@ -1,0 +1,1 @@
+Test AUROC of token probability vs. linear probe across (a) question-length quartiles, (b) uppercase negation keyword presence, and (c) MMLU category for q15 (n=2844). Source: results/q15/breakdowns_s42.csv.

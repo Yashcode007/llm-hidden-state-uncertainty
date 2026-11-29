@@ -1,0 +1,124 @@
+{
+  "start_time_utc": "2026-11-29T05:45:51.282481+00:00",
+  "end_time_utc": "2026-11-29T05:45:51.606358+00:00",
+  "runtime_seconds": 0.324,
+  "git_commit": "a9d5e967410612020493ef0ff0af85888f3b744d",
+  "package_versions": {
+    "python": "3.11.9",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0",
+    "accelerate": "1.16.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "row_counts": {
+    "hypotheses": 7
+  },
+  "seeds": {
+    "global": 0,
+    "main_split": 42,
+    "robustness_splits": [
+      43,
+      44
+    ],
+    "shuffle_labels": 0,
+    "bootstrap": 0,
+    "subsample": 0
+  },
+  "config": {
+    "models": {
+      "q15": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": false
+      },
+      "q15rand": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": true,
+        "init_seed": 1234,
+        "labels_from": "q15"
+      },
+      "q05": {
+        "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "random_init": false
+      }
+    },
+    "dtype": "auto",
+    "hidden_save_dtype": "float16",
+    "batch_size": 1,
+    "max_prompt_tokens": 2048,
+    "seeds": {
+      "global": 0,
+      "main_split": 42,
+      "robustness_splits": [
+        43,
+        44
+      ],
+      "shuffle_labels": 0,
+      "bootstrap": 0,
+      "subsample": 0
+    },
+    "split_fracs": {
+      "train": 0.6,
+      "dev": 0.2,
+      "test": 0.2
+    },
+    "prompt_format": "primary",
+    "probe": {
+      "C_grid": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ],
+      "max_iter": 5000,
+      "standardize": true,
+      "class_weight": null
+    },
+    "text_baseline": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_features": 50000,
+        "sublinear_tf": true
+      }
+    },
+    "metrics": {
+      "ece_bins": 15,
+      "bootstrap_resamples": 1000,
+      "coverage_targets": [
+        0.9,
+        0.8,
+        0.7,
+        0.5
+      ]
+    },
+    "within_subject": {
+      "min_n": 20,
+      "min_per_class": 3
+    },
+    "negation_keywords": [
+      "NOT",
+      "EXCEPT",
+      "LEAST",
+      "FALSE",
+      "INCORRECT"
+    ]
+  },
+  "extra": {
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\digest_20261129-111551.log"
+  }
+}

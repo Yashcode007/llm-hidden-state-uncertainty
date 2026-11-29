@@ -1,0 +1,7 @@
+Dataset / Category,n,n_train,n_dev,n_test,acc_q15,acc_q15rand
+MMLU STEM,3018,1807,600,611,0.519,0.264
+MMLU humanities,4705,2817,936,952,0.527,0.251
+MMLU social_sciences,3077,1842,612,623,0.689,0.244
+MMLU other,3242,1940,644,658,0.638,0.268
+MMLU (all),14042,8406,2792,2844,0.586,0.256
+ARC-Challenge (test),1165,1117,295,1165,0.762,0.275

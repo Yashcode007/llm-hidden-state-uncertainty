@@ -1,0 +1,5 @@
+group,n_in_test,share_of_test,n_sampled
+a_probe_catches_error,402,0.14135021097046413,8
+b_both_fooled,386,0.13572433192686356,8
+c_probe_rescues,0,0.0,0
+d_verbal_overconfident_wrong,962,0.33825597749648384,8

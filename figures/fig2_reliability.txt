@@ -1,0 +1,1 @@
+15-bin reliability diagrams (top) and confidence histograms (bottom) on the MMLU seed-42 test split for q15 (n=2844). Diagonal dashed lines show perfect calibration; hatched red regions mark calibration gaps. Titles report test ECE from results/q15/metrics_main_s42.csv. Source: results/q15/scores_s42.csv, results/q15/metrics_main_s42.csv.

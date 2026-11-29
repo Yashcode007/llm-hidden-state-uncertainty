@@ -1,0 +1,1 @@
+Overlaid density histograms of predicted confidence for correct vs. wrong answers on MMLU seed-42 test split (q15, n=2844). Source: results/q15/scores_s42.csv.

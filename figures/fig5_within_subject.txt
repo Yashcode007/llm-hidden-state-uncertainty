@@ -1,0 +1,1 @@
+Within-subject AUROC analysis across 57 MMLU test subjects meeting n >= 20 and >= 3 examples per class. (a) Pooled test AUROC vs. sample-weighted mean within-subject AUROC (subject prior drops to 0.500 by construction). (b) Per-subject probe vs. token AUROC sized by subject test count n. Source: results/q15/within_subject_summary_s42.csv, results/q15/within_subject_s42.csv.

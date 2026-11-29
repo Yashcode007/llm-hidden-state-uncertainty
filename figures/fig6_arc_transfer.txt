@@ -1,0 +1,1 @@
+MMLU-to-ARC-Challenge transfer on ARC test (n=1165, q15). (a) Test AUROC with 95% bootstrap CIs and MMLU in-domain probe reference line (0.796); (b) Test ECE (15 bins). Source: results/q15/arc_results_s42.csv, results/q15/metrics_main_s42.csv.

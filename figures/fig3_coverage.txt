@@ -1,0 +1,1 @@
+Selective accuracy vs. coverage curves on MMLU seed-42 test split for q15 (n=2844), compared against the oracle upper bound and the accept-all baseline (0.586). Circular markers highlight the dev-selected coverage@0.8 operating points. Source: results/q15/coverage_curves_s42.csv, results/q15/selective_s42.csv.

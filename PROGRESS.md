@@ -10,6 +10,6 @@
 | 6 — Metrics & temperature scaling | pass (T=5.613 WARN accepted, D9) | `pytest` 6/6, `T=5.6132`, dev NLL `2.6937->1.0081`, dev ECE `0.3203->0.0631`, test ECE `0.3243->0.0821` | `src/metrics.py`, `src/calibrate.py`, `tests/test_metrics.py`, `results/q15/calibration_s42.*`, `results/q15/temperature_sweep_s42.csv` | 2026-11-29 |
 | 7 — Baselines & probes | pass | Text AUROC 0.7057; Probe `ℓ*=28`, `C=1e-4`, dev 0.7863 / test 0.7957; shuf [0.4589, 0.5141]; rand 0.6960 | `results/q15/probe_layers_s42.csv`, `probe_selection_s42.json`, `scores_s42.csv`, `logs/check_7.md` | 2026-11-29 |
 | 8 — Evaluation & transfer | pass | Probe AUROC 0.7957 (ECE 0.0384) > Token 0.7783 (Δ+0.0174 sig); within 0.7471; ARC 0.8236 | `results/q15/metrics_main_s42.csv`, `deltas_s42.csv`, `selective_s42.csv`, `within_subject_*.csv`, `transfer_matrix_s42.csv`, `arc_results_s42.csv` | 2026-11-29 |
-| 9 — Analysis, figures, tables, digest | todo | — | — | — |
+| 9 — Analysis, figures, tables, digest | pass | Confident-error catch 51.0% (402/788); `fig1`–`fig8` & `tab1`–`tab6` generated; `RESULTS_DIGEST.md` written | `examples/examples_s42.csv`, `figures/fig1–8.*`, `tables/tab1–6.*`, `RESULTS_DIGEST.md`, `logs/check_9.md` | 2026-11-29 |
 | 10 — Robustness & `q05` (P1) | todo | — | — | — |
 | 11 — Final validation & packaging | todo | — | — | — |
