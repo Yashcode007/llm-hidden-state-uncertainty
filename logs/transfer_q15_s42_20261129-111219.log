@@ -1,0 +1,26 @@
+2026-11-29 11:12:22 | INFO | 8d category train counts={'STEM': 1807, 'humanities': 2817, 'social_sciences': 1842, 'other': 1940} -> equalized n_train=1807
+2026-11-29 11:12:59 | INFO | Text baseline C=0.01 -> dev AUROC=0.6613
+2026-11-29 11:12:59 | INFO | Text baseline C=0.1 -> dev AUROC=0.6776
+2026-11-29 11:12:59 | INFO | Text baseline C=1 -> dev AUROC=0.6713
+2026-11-29 11:12:59 | INFO | Text baseline C=10 -> dev AUROC=0.6308
+2026-11-29 11:13:29 | INFO | Text baseline C=0.01 -> dev AUROC=0.6585
+2026-11-29 11:13:29 | INFO | Text baseline C=0.1 -> dev AUROC=0.6759
+2026-11-29 11:13:29 | INFO | Text baseline C=1 -> dev AUROC=0.6928
+2026-11-29 11:13:30 | INFO | Text baseline C=10 -> dev AUROC=0.6720
+2026-11-29 11:13:53 | INFO | Text baseline C=0.01 -> dev AUROC=0.6128
+2026-11-29 11:13:53 | INFO | Text baseline C=0.1 -> dev AUROC=0.6468
+2026-11-29 11:13:53 | INFO | Text baseline C=1 -> dev AUROC=0.6540
+2026-11-29 11:13:53 | INFO | Text baseline C=10 -> dev AUROC=0.6211
+2026-11-29 11:14:16 | INFO | Text baseline C=0.01 -> dev AUROC=0.6071
+2026-11-29 11:14:16 | INFO | Text baseline C=0.1 -> dev AUROC=0.6366
+2026-11-29 11:14:16 | INFO | Text baseline C=1 -> dev AUROC=0.6494
+2026-11-29 11:14:17 | INFO | Text baseline C=10 -> dev AUROC=0.6275
+2026-11-29 11:14:17 | INFO | Saved 8d transfer_matrix (64 rows) to C:\Users\shash\OneDrive\Desktop\experimentations_nlp\results\q15
+2026-11-29 11:14:17 | INFO | ARC test verbal parse_rate=1.0000 (0 unparsed -> MMLU dev median 0.9500)
+2026-11-29 11:14:29 | INFO | Saved 8e arc_results:
+    method train_source  n_train  layer  accuracy    auroc  auroc_lo  auroc_hi      ece    brier     aurc
+     token         none        0    NaN  0.762232 0.803887  0.774156  0.831331 0.208256 0.213798 0.091897
+  token_ts     mmlu_dev     2792    NaN  0.762232 0.811482  0.782622  0.838501 0.084917 0.147294 0.089274
+    verbal         none        0    NaN  0.762232 0.503236  0.490693  0.517823 0.183047 0.214964 0.236577
+      text   mmlu_train     8406    NaN  0.762232 0.544752  0.504133  0.582272 0.147798 0.205100 0.207172
+probe_mmlu   mmlu_train     8406   28.0  0.762232 0.823605  0.795718  0.847986 0.049390 0.139141 0.081402
