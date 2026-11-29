@@ -7,7 +7,7 @@
 | 3 — Forward pass (`q15`) | pass | MMLU acc 0.5864, ARC test 0.7622, `letter_mass` 0.9943, `top1_is_letter` 0.9944, gate `primary` | `results/q15/forward_*.csv`, `hidden_*.npy`, `gate.json`, `logs/check_3.md` | 2026-11-29 |
 | 4 — Forward pass (`q15rand`, `q05`) | pass (`q15rand`; `q05` in P10) | `q15rand` MMLU acc 0.2564, ARC 0.2608, embed cos `-4.88e-05` | `results/q15rand/forward_*.csv`, `hidden_*.npy`, `logs/check_4.md` | 2026-11-29 |
 | 5 — Verbal & P(True) | pass (verbal; P(True) in P10) | MMLU parse 100.00% (mean corr 0.9298 / wrong 0.9260), ARC 100.00% | `results/q15/verbal_*.csv`, `logs/check_5.md` | 2026-11-29 |
-| 6 — Metrics & temperature scaling | todo | — | — | — |
+| 6 — Metrics & temperature scaling | pass (T=5.613 WARN accepted, D9) | `pytest` 6/6, `T=5.6132`, dev NLL `2.6937->1.0081`, dev ECE `0.3203->0.0631`, test ECE `0.3243->0.0821` | `src/metrics.py`, `src/calibrate.py`, `tests/test_metrics.py`, `results/q15/calibration_s42.*`, `results/q15/temperature_sweep_s42.csv` | 2026-11-29 |
 | 7 — Baselines & probes | todo | — | — | — |
 | 8 — Evaluation & transfer | todo | — | — | — |
 | 9 — Analysis, figures, tables, digest | todo | — | — | — |
