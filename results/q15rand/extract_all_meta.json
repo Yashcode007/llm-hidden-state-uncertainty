@@ -1,0 +1,159 @@
+{
+  "start_time_utc": "2026-11-29T02:35:44.867790+00:00",
+  "end_time_utc": "2026-11-29T02:57:33.106315+00:00",
+  "runtime_seconds": 1308.239,
+  "git_commit": "69730fe797d1600ebf3c15e14ad22321df4cf77b",
+  "package_versions": {
+    "python": "3.11.9",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0",
+    "accelerate": "1.16.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "row_counts": {
+    "mmlu": 14042,
+    "arc": 2577
+  },
+  "seeds": {
+    "global": 0,
+    "main_split": 42,
+    "robustness_splits": [
+      43,
+      44
+    ],
+    "shuffle_labels": 0,
+    "bootstrap": 0,
+    "subsample": 0
+  },
+  "config": {
+    "models": {
+      "q15": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": false
+      },
+      "q15rand": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": true,
+        "init_seed": 1234,
+        "labels_from": "q15"
+      },
+      "q05": {
+        "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "random_init": false
+      }
+    },
+    "dtype": "auto",
+    "hidden_save_dtype": "float16",
+    "batch_size": 1,
+    "max_prompt_tokens": 2048,
+    "seeds": {
+      "global": 0,
+      "main_split": 42,
+      "robustness_splits": [
+        43,
+        44
+      ],
+      "shuffle_labels": 0,
+      "bootstrap": 0,
+      "subsample": 0
+    },
+    "split_fracs": {
+      "train": 0.6,
+      "dev": 0.2,
+      "test": 0.2
+    },
+    "prompt_format": "primary",
+    "probe": {
+      "C_grid": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ],
+      "max_iter": 5000,
+      "standardize": true,
+      "class_weight": null
+    },
+    "text_baseline": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_features": 50000,
+        "sublinear_tf": true
+      }
+    },
+    "metrics": {
+      "ece_bins": 15,
+      "bootstrap_resamples": 1000,
+      "coverage_targets": [
+        0.9,
+        0.8,
+        0.7,
+        0.5
+      ]
+    },
+    "within_subject": {
+      "min_n": 20,
+      "min_per_class": 3
+    },
+    "negation_keywords": [
+      "NOT",
+      "EXCEPT",
+      "LEAST",
+      "FALSE",
+      "INCORRECT"
+    ]
+  },
+  "extra": {
+    "embed_l2_norm": 303.6012268066406,
+    "prompt_format": "primary",
+    "summaries": {
+      "mmlu": {
+        "n_rows": 14042,
+        "hidden_shape": [
+          14042,
+          29,
+          1536
+        ],
+        "accuracy": 0.25637373593505197,
+        "mean_letter_mass": 3.174543286288981e-05,
+        "min_letter_mass": 7.623535566381179e-06,
+        "top1_is_letter_rate": 0.0,
+        "max_n_prompt_tokens": 1044,
+        "p99_n_prompt_tokens": 514.0,
+        "elapsed_seconds": 989.329
+      },
+      "arc": {
+        "n_rows": 2577,
+        "hidden_shape": [
+          2577,
+          29,
+          1536
+        ],
+        "accuracy": 0.2607683352735739,
+        "mean_letter_mass": 3.4522417825080435e-05,
+        "min_letter_mass": 1.0027672033174895e-05,
+        "top1_is_letter_rate": 0.0,
+        "max_n_prompt_tokens": 241,
+        "p99_n_prompt_tokens": 182.23999999999978,
+        "elapsed_seconds": 167.192
+      }
+    },
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\extract_q15rand_all_20261129-080544.log"
+  }
+}

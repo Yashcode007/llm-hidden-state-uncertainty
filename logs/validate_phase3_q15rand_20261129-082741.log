@@ -1,0 +1,4 @@
+2026-11-29 08:27:43 | INFO | Initializing random-weights model q15rand from config Qwen/Qwen2.5-1.5B-Instruct (seed=1234, dtype=torch.bfloat16)
+2026-11-29 08:30:04 | INFO | [q15rand/mmlu] shape=(14042, 29, 1536) (True), order=True, no_nan=(True,True), tok_max=1044 (p99=514.0, ok=True), det_max_dlogit=0.000000 (ok=True), lm_head_rel_err=(direct=0.000000, normed=0.000000, ok=True), acc=0.2564
+2026-11-29 08:30:06 | INFO | [q15rand/arc] shape=(2577, 29, 1536) (True), order=True, no_nan=(True,True), tok_max=241 (p99=182.2, ok=True), det_max_dlogit=0.000000 (ok=True), lm_head_rel_err=(direct=0.000000, normed=0.000000, ok=True), acc=0.2608
+2026-11-29 08:30:06 | INFO | Phase 3 validation for q15rand: PASS (lm_convention=direct_lm_head, log=C:\Users\shash\OneDrive\Desktop\experimentations_nlp\logs\validate_phase3_q15rand_20261129-082741.log)

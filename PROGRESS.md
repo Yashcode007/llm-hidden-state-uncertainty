@@ -5,7 +5,7 @@
 | 1 — Environment & scaffold | pass | CUDA True, RTX 4050 6.0 GB, bf16, q15 test="4", peak 2.886 GB | `env_report.txt`, `configs/config.yaml`, `src/common.py`, `src/validate.py`, `run_all.py`, `requirements*.txt`, `DECISIONS.md` | 2026-11-29 |
 | 2 — Data & frozen splits | pass | MMLU 14,042 (8406/2792/2844); ARC 2,577 (1117/295/1165); SHA-256 `c87c3de3b31b10f4386a90e2d89e1cfc906307dbd13570ab37e1c568ba8e1cca` | `splits/split_assignments.csv`, `data/mmlu.jsonl`, `data/arc_challenge.jsonl`, `src/data.py` | 2026-11-29 |
 | 3 — Forward pass (`q15`) | pass | MMLU acc 0.5864, ARC test 0.7622, `letter_mass` 0.9943, `top1_is_letter` 0.9944, gate `primary` | `results/q15/forward_*.csv`, `hidden_*.npy`, `gate.json`, `logs/check_3.md` | 2026-11-29 |
-| 4 — Forward pass (`q15rand`, `q05`) | todo | — | — | — |
+| 4 — Forward pass (`q15rand`, `q05`) | pass (`q15rand`; `q05` in P10) | `q15rand` MMLU acc 0.2564, ARC 0.2608, embed cos `-4.88e-05` | `results/q15rand/forward_*.csv`, `hidden_*.npy`, `logs/check_4.md` | 2026-11-29 |
 | 5 — Verbal & P(True) | todo | — | — | — |
 | 6 — Metrics & temperature scaling | todo | — | — | — |
 | 7 — Baselines & probes | todo | — | — | — |

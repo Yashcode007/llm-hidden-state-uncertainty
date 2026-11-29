@@ -1,0 +1,4 @@
+2026-11-29 08:05:46 | INFO | Initializing random-weights model q15rand from config Qwen/Qwen2.5-1.5B-Instruct (seed=1234, dtype=torch.bfloat16)
+2026-11-29 08:08:15 | INFO | Model q15rand embed_tokens L2 norm: 303.6012
+2026-11-29 08:24:45 | INFO | Finished q15rand/mmlu: {'n_rows': 14042, 'hidden_shape': [14042, 29, 1536], 'accuracy': 0.25637373593505197, 'mean_letter_mass': 3.174543286288981e-05, 'min_letter_mass': 7.623535566381179e-06, 'top1_is_letter_rate': 0.0, 'max_n_prompt_tokens': 1044, 'p99_n_prompt_tokens': 514.0, 'elapsed_seconds': 989.329}
+2026-11-29 08:27:33 | INFO | Finished q15rand/arc: {'n_rows': 2577, 'hidden_shape': [2577, 29, 1536], 'accuracy': 0.2607683352735739, 'mean_letter_mass': 3.4522417825080435e-05, 'min_letter_mass': 1.0027672033174895e-05, 'top1_is_letter_rate': 0.0, 'max_n_prompt_tokens': 241, 'p99_n_prompt_tokens': 182.23999999999978, 'elapsed_seconds': 167.192}
