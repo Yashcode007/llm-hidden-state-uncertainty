@@ -1,0 +1,16 @@
+{
+  "model": "q15",
+  "split_seed": 42,
+  "best_layer": 28,
+  "best_C": 0.0001,
+  "dev_auroc": 0.786303948430398,
+  "test_auroc": 0.7957059395257737,
+  "shuffled_best_layer_on_perm_dev": 9,
+  "shuffled_best_C": 1.0,
+  "randinit": {
+    "best_layer": 5,
+    "best_C": 0.0001,
+    "dev_auroc": 0.6742130750605326,
+    "test_auroc": 0.695955626206959
+  }
+}

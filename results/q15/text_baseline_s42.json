@@ -1,0 +1,9 @@
+{
+  "model": "q15",
+  "split_seed": 42,
+  "best_C": 1.0,
+  "dev_auroc": 0.6968884074593262,
+  "n_features": 44880,
+  "test_auroc": 0.7057295422818579,
+  "subjprior_test_auroc": 0.6974586391132989
+}
