@@ -1,0 +1,28 @@
+{
+  "model": "q15",
+  "primary": {
+    "prompt_format": "primary",
+    "n": 200,
+    "letter_token_ids": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "mean_letter_mass": 0.9912054709158837,
+    "top1_is_letter_rate": 0.99,
+    "accuracy": 0.55,
+    "gate_passed": true,
+    "max_n_prompt_tokens": 681,
+    "p99_n_prompt_tokens": 497.61999999999944,
+    "determinism_max_abs_dlogit": 0.0,
+    "lm_head_check": {
+      "convention": "direct_lm_head",
+      "max_rel_err_direct": 0.0036212398800009827,
+      "max_rel_err_normed": 0.12054363403325781
+    },
+    "elapsed_seconds": 38.065,
+    "sec_per_question": 0.1903
+  },
+  "chosen_format": "primary"
+}

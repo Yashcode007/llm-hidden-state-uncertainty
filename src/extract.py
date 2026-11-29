@@ -109,8 +109,8 @@ def run_single_question(model, tokenizer, rec: dict, letter_ids: list[int], prom
     top1_token = tokenizer.decode([top1_id])
     top1_is_letter = int(top1_id in letter_ids)
 
-    # Stack (L+1, D) at the last prompt token
-    hs = torch.stack([h[0, -1, :] for h in out.hidden_states], dim=0).cpu().numpy()
+    # Stack (L+1, D) at the last prompt token (cast bf16->float32 before numpy)
+    hs = torch.stack([h[0, -1, :] for h in out.hidden_states], dim=0).float().cpu().numpy()
 
     row = {
         "qid": rec["qid"],

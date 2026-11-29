@@ -1,0 +1,2 @@
+2026-11-29 03:19:36 | INFO | Loading pretrained model q15 (Qwen/Qwen2.5-1.5B-Instruct, dtype=torch.bfloat16)
+2026-11-29 03:19:54 | INFO | Model q15 embed_tokens L2 norm: 398.5629
