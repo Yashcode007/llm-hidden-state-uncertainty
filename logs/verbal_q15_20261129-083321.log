@@ -1,0 +1,39 @@
+2026-11-29 08:33:48 | INFO | [q15/dev100_gate] n=100, parsed=100 (100.00%), mean_correct=0.9383, mean_wrong=0.9250
+2026-11-29 08:33:48 | INFO | [q15/dev100_gate] top-10 parsed values (val, count, share): [(0.95, 85, 0.85), (0.85, 13, 0.13), (0.75, 2, 0.02)]
+2026-11-29 08:33:48 | INFO | [q15/dev100_gate] 10 random raw verbal outputs:
+2026-11-29 08:33:48 | INFO |   mmlu-03661 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-10572 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-11642 -> raw='75' | conf=0.75 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-12419 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-10016 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-13570 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-01215 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-03700 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-04973 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 08:33:48 | INFO |   mmlu-06941 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO | [q15/mmlu] n=14042, parsed=14042 (100.00%), mean_correct=0.9298, mean_wrong=0.9260
+2026-11-29 09:11:40 | INFO | [q15/mmlu] top-10 parsed values (val, count, share): [(0.95, 11663, 0.8306), (0.85, 1668, 0.1188), (0.75, 643, 0.0458), (1.0, 25, 0.0018), (0.9, 15, 0.0011), (0.5, 14, 0.001), (0.6, 7, 0.0005), (0.65, 6, 0.0004), (0.4, 1, 0.0001)]
+2026-11-29 09:11:40 | INFO | [q15/mmlu] 10 random raw verbal outputs:
+2026-11-29 09:11:40 | INFO |   mmlu-04355 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-02572 -> raw='85' | conf=0.85 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-00224 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-10097 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-07041 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-00398 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-08623 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-10272 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-13019 -> raw='85' | conf=0.85 | parsed=1
+2026-11-29 09:11:40 | INFO |   mmlu-11427 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO | [q15/arc_test] n=1165, parsed=1165 (100.00%), mean_correct=0.9455, mean_wrong=0.9446
+2026-11-29 09:15:05 | INFO | [q15/arc_test] top-10 parsed values (val, count, share): [(0.95, 1116, 0.9579), (0.85, 43, 0.0369), (0.75, 6, 0.0052)]
+2026-11-29 09:15:05 | INFO | [q15/arc_test] 10 random raw verbal outputs:
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_416645 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_SC_416104 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_SC_409245 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_7234378 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-MCAS_2014_8_16 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-TIMSS_1995_8_L6 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_7218628 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-MCAS_1998_4_13 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_7057488 -> raw='95' | conf=0.95 | parsed=1
+2026-11-29 09:15:05 | INFO |   arc-test-Mercury_400091 -> raw='95' | conf=0.95 | parsed=1
