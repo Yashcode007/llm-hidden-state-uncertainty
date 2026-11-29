@@ -1,0 +1,4 @@
+2026-11-29 12:16:02 | INFO | Loading pretrained model q05 (Qwen/Qwen2.5-0.5B-Instruct, dtype=torch.bfloat16)
+2026-11-29 12:16:11 | INFO | [q05/mmlu] shape=(14042, 25, 896) (True), order=True, no_nan=(True,True), tok_max=1044 (p99=514.0, ok=True), det_max_dlogit=0.000000 (ok=True), lm_head_rel_err=(direct=0.000000, normed=0.131813, ok=True), acc=0.3653
+2026-11-29 12:16:13 | INFO | [q05/arc] shape=(2577, 25, 896) (True), order=True, no_nan=(True,True), tok_max=241 (p99=182.2, ok=True), det_max_dlogit=0.000000 (ok=True), lm_head_rel_err=(direct=0.000000, normed=0.128003, ok=True), acc=0.4152
+2026-11-29 12:16:13 | INFO | Phase 3 validation for q05: PASS (lm_convention=direct_lm_head, log=C:\Users\shash\OneDrive\Desktop\experimentations_nlp\logs\validate_phase3_q05_20261129-121600.log)

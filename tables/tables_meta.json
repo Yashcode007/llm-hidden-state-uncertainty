@@ -1,8 +1,8 @@
 {
-  "start_time_utc": "2026-11-29T05:45:44.194273+00:00",
-  "end_time_utc": "2026-11-29T05:45:44.470819+00:00",
-  "runtime_seconds": 0.277,
-  "git_commit": "a9d5e967410612020493ef0ff0af85888f3b744d",
+  "start_time_utc": "2026-11-29T07:51:42.054390+00:00",
+  "end_time_utc": "2026-11-29T07:51:42.477255+00:00",
+  "runtime_seconds": 0.423,
+  "git_commit": "a35b6e4a25d311912d64675f2689c211877012c6",
   "package_versions": {
     "python": "3.11.9",
     "torch": "2.6.0+cu124",
@@ -16,7 +16,7 @@
     "matplotlib": "3.11.2"
   },
   "row_counts": {
-    "tables_written": 6
+    "tables_written": 7
   },
   "seeds": {
     "global": 0,
@@ -131,8 +131,10 @@
       "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab5_transfer.csv",
       "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab5_transfer.tex",
       "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab6_within_subject.csv",
-      "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab6_within_subject.tex"
+      "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab6_within_subject.tex",
+      "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab7_robustness.csv",
+      "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\tables\\tab7_robustness.tex"
     ],
-    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\tables_20261129-111544.log"
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\tables_20261129-132142.log"
   }
 }

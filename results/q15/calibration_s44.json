@@ -1,0 +1,12 @@
+{
+  "model": "q15",
+  "split_seed": 44,
+  "n_dev": 2792,
+  "T": 5.564132766968341,
+  "dev_nll_before": 2.656520744385008,
+  "dev_nll_after": 1.0040855216226672,
+  "dev_ece_before": 0.3254056704779522,
+  "dev_ece_after": 0.0745807748776523,
+  "mmlu_accuracy_unchanged": true,
+  "mmlu_accuracy": 0.5863837060247828
+}

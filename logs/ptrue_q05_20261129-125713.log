@@ -1,0 +1,3 @@
+2026-11-29 12:57:35 | INFO | P(True) token IDs: True=2514 ('True'), False=4049 ('False')
+2026-11-29 13:13:34 | INFO | MMLU P(True) {'mean_correct': 0.4989065685527856, 'mean_wrong': 0.431493519167103}
+2026-11-29 13:13:34 | INFO | ARC test P(True) {'mean_correct': 0.4578281513724241, 'mean_wrong': 0.3441487033325994}

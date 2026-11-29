@@ -1,0 +1,292 @@
+{
+  "start_time_utc": "2026-11-29T06:46:19.842306+00:00",
+  "end_time_utc": "2026-11-29T07:26:05.668655+00:00",
+  "runtime_seconds": 2385.826,
+  "git_commit": "a35b6e4a25d311912d64675f2689c211877012c6",
+  "package_versions": {
+    "python": "3.11.9",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0",
+    "accelerate": "1.16.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "row_counts": {
+    "mmlu": 14042,
+    "arc_test": 1165
+  },
+  "seeds": {
+    "global": 0,
+    "main_split": 42,
+    "robustness_splits": [
+      43,
+      44
+    ],
+    "shuffle_labels": 0,
+    "bootstrap": 0,
+    "subsample": 0
+  },
+  "config": {
+    "models": {
+      "q15": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": false
+      },
+      "q15rand": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": true,
+        "init_seed": 1234,
+        "labels_from": "q15"
+      },
+      "q05": {
+        "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "random_init": false
+      }
+    },
+    "dtype": "auto",
+    "hidden_save_dtype": "float16",
+    "batch_size": 1,
+    "max_prompt_tokens": 2048,
+    "seeds": {
+      "global": 0,
+      "main_split": 42,
+      "robustness_splits": [
+        43,
+        44
+      ],
+      "shuffle_labels": 0,
+      "bootstrap": 0,
+      "subsample": 0
+    },
+    "split_fracs": {
+      "train": 0.6,
+      "dev": 0.2,
+      "test": 0.2
+    },
+    "prompt_format": "primary",
+    "probe": {
+      "C_grid": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ],
+      "max_iter": 5000,
+      "standardize": true,
+      "class_weight": null
+    },
+    "text_baseline": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_features": 50000,
+        "sublinear_tf": true
+      }
+    },
+    "metrics": {
+      "ece_bins": 15,
+      "bootstrap_resamples": 1000,
+      "coverage_targets": [
+        0.9,
+        0.8,
+        0.7,
+        0.5
+      ]
+    },
+    "within_subject": {
+      "min_n": 20,
+      "min_per_class": 3
+    },
+    "negation_keywords": [
+      "NOT",
+      "EXCEPT",
+      "LEAST",
+      "FALSE",
+      "INCORRECT"
+    ]
+  },
+  "extra": {
+    "gate_100": {
+      "n": 100,
+      "n_parsed": 100,
+      "parse_rate": 1.0,
+      "mean_correct": 0.882439024390244,
+      "mean_wrong": 0.8793220338983051,
+      "top10": [
+        [
+          0.85,
+          64,
+          0.64
+        ],
+        [
+          0.95,
+          27,
+          0.27
+        ],
+        [
+          0.87,
+          3,
+          0.03
+        ],
+        [
+          0.98,
+          2,
+          0.02
+        ],
+        [
+          0.9,
+          1,
+          0.01
+        ],
+        [
+          0.97,
+          1,
+          0.01
+        ],
+        [
+          0.82,
+          1,
+          0.01
+        ],
+        [
+          0.75,
+          1,
+          0.01
+        ]
+      ]
+    },
+    "mmlu_summary": {
+      "n": 14042,
+      "n_parsed": 14042,
+      "parse_rate": 1.0,
+      "mean_correct": 0.884080717488789,
+      "mean_wrong": 0.8892056546617301,
+      "top10": [
+        [
+          0.85,
+          7937,
+          0.5652
+        ],
+        [
+          0.95,
+          4538,
+          0.3232
+        ],
+        [
+          0.98,
+          357,
+          0.0254
+        ],
+        [
+          0.92,
+          221,
+          0.0157
+        ],
+        [
+          0.75,
+          189,
+          0.0135
+        ],
+        [
+          0.93,
+          162,
+          0.0115
+        ],
+        [
+          0.87,
+          161,
+          0.0115
+        ],
+        [
+          0.9,
+          156,
+          0.0111
+        ],
+        [
+          0.8,
+          109,
+          0.0078
+        ],
+        [
+          0.83,
+          72,
+          0.0051
+        ]
+      ]
+    },
+    "arc_summary": {
+      "n": 1165,
+      "n_parsed": 1165,
+      "parse_rate": 1.0,
+      "mean_correct": 0.8925423728813556,
+      "mean_wrong": 0.8945165945165943,
+      "top10": [
+        [
+          0.85,
+          611,
+          0.5245
+        ],
+        [
+          0.95,
+          503,
+          0.4318
+        ],
+        [
+          0.75,
+          12,
+          0.0103
+        ],
+        [
+          0.93,
+          8,
+          0.0069
+        ],
+        [
+          0.9,
+          7,
+          0.006
+        ],
+        [
+          0.8,
+          6,
+          0.0052
+        ],
+        [
+          0.98,
+          6,
+          0.0052
+        ],
+        [
+          0.92,
+          4,
+          0.0034
+        ],
+        [
+          0.83,
+          3,
+          0.0026
+        ],
+        [
+          0.87,
+          3,
+          0.0026
+        ]
+      ]
+    },
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\verbal_q05_20261129-121619.log"
+  }
+}

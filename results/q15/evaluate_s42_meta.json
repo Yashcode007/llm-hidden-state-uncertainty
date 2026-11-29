@@ -1,8 +1,8 @@
 {
-  "start_time_utc": "2026-11-29T05:41:14.724811+00:00",
-  "end_time_utc": "2026-11-29T05:42:15.142726+00:00",
-  "runtime_seconds": 60.418,
-  "git_commit": "ecba4926f0bc5e97650ecc12619b64f72d5c25a0",
+  "start_time_utc": "2026-11-29T06:25:44.788061+00:00",
+  "end_time_utc": "2026-11-29T06:26:49.369876+00:00",
+  "runtime_seconds": 64.582,
+  "git_commit": "a35b6e4a25d311912d64675f2689c211877012c6",
   "package_versions": {
     "python": "3.11.9",
     "torch": "2.6.0+cu124",
@@ -18,8 +18,8 @@
   "row_counts": {
     "dev": 2792,
     "test": 2844,
-    "methods": 8,
-    "selective_rows": 35,
+    "methods": 9,
+    "selective_rows": 40,
     "within_subjects_used": 57
   },
   "seeds": {
@@ -117,6 +117,6 @@
     ]
   },
   "extra": {
-    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\evaluate_q15_s42_20261129-111114.log"
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\evaluate_q15_s42_20261129-115544.log"
   }
 }

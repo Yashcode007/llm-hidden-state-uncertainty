@@ -1,0 +1,6 @@
+2026-11-29 13:14:52 | INFO | Running probe variant 'real' across 25 layers (n_jobs=4)...
+2026-11-29 13:16:34 | INFO | Variant 'real' best_layer=20, best_C=0.001, dev_auroc=0.6725, test_auroc=0.6645
+2026-11-29 13:16:34 | INFO | Running probe variant 'shuffled' across 25 layers (n_jobs=4)...
+2026-11-29 13:18:13 | INFO | Variant 'shuffled' best_layer=15, best_C=1, dev_auroc=0.5193, test_auroc=0.4872
+2026-11-29 13:18:13 | INFO | Imputing 0 unparsed verbal values with dev median 0.8500
+2026-11-29 13:18:13 | INFO | Saved probe_layers, probe_selection, and scores (5636 rows) to C:\Users\shash\OneDrive\Desktop\experimentations_nlp\results\q05

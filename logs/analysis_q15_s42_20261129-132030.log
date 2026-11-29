@@ -1,0 +1,51 @@
+2026-11-29 13:20:40 | INFO | Confident-error catch rate (n_conf_err=788):
+  method  n_confident_errors  n_caught  catch_rate  n_flagged  n_flagged_wrong  flag_precision
+   probe                 788       402    0.510152       1151              760        0.660295
+    text                 788       312    0.395939        877              559        0.637400
+  verbal                 788         0    0.000000          0                0             NaN
+token_ts                 788       275    0.348985        983              662        0.673449
+   ptrue                 788       646    0.819797       2012             1025        0.509443
+2026-11-29 13:20:41 | INFO | Breakdowns:
+     group_type     group_value    n  accuracy  auroc_token  ece_token  auroc_probe  ece_probe
+       category            STEM  611  0.507365     0.746694   0.367526     0.743854   0.061801
+       category      humanities  952  0.522059     0.765324   0.364822     0.788264   0.053924
+       category social_sciences  623  0.667737     0.780338   0.284951     0.796172   0.062001
+       category           other  658  0.674772     0.786825   0.267164     0.818210   0.054697
+length_quartile   Q1 (shortest)  718  0.686630     0.776971   0.261139     0.800433   0.046383
+length_quartile              Q2  707  0.656294     0.827116   0.283970     0.823808   0.052532
+length_quartile              Q3  708  0.529661     0.750114   0.358962     0.774358   0.045092
+length_quartile    Q4 (longest)  711  0.471167     0.705510   0.395049     0.735503   0.037764
+       negation          absent 2793  0.585034     0.777909   0.325184     0.796048   0.040582
+       negation         present   51  0.647059     0.796296   0.275502     0.772727   0.190134
+2026-11-29 13:20:41 | INFO | Disagreement 2x2:
+token_level probe_level  token_dev_median  probe_dev_median    n    share  n_correct  accuracy
+       high        high          0.998055          0.574375 1296 0.455696       1082  0.834877
+       high         low          0.998055          0.574375  156 0.054852         64  0.410256
+        low        high          0.998055          0.574375  161 0.056610         96  0.596273
+        low         low          0.998055          0.574375 1231 0.432841        425  0.345248
+2026-11-29 13:20:41 | INFO | Letter bias:
+   scope letter  n_gold  gold_share  n_pred  pred_share  accuracy_on_gold_letter
+    test      A     628    0.220816     731    0.257032                 0.633758
+    test      B     674    0.236990     888    0.312236                 0.649852
+    test      C     758    0.266526     618    0.217300                 0.543536
+    test      D     784    0.275668     607    0.213432                 0.534439
+all_mmlu      A    3222    0.229454    3672    0.261501                 0.624767
+all_mmlu      B    3462    0.246546    4369    0.311138                 0.647603
+all_mmlu      C    3582    0.255092    2912    0.207378                 0.525126
+all_mmlu      D    3776    0.268908    3089    0.219983                 0.555614
+2026-11-29 13:20:41 | INFO | Example group sizes (n_test=2844):
+                       group  n_in_test  share_of_test  n_sampled
+       a_probe_catches_error        402       0.141350          8
+               b_both_fooled        386       0.135724          8
+             c_probe_rescues          0       0.000000          0
+d_verbal_overconfident_wrong        962       0.338256          8
+2026-11-29 13:20:41 | INFO | Verbal test distribution stats: {'n_test': 2844, 'n_parsed_test': 2844, 'parse_rate_test': 1.0, 'pearson_r': 0.037941125231468954, 'pearson_p': 0.04305175524038824, 'spearman_r': 0.0437045286283668, 'spearman_p': 0.019763109456008354}
+ verbal_conf  count    share  accuracy
+        0.95   2373 0.834388  0.597134
+        0.85    322 0.113221  0.524845
+        0.75    135 0.047468  0.562963
+        0.90      4 0.001406  0.250000
+        1.00      4 0.001406  0.250000
+        0.60      3 0.001055  0.666667
+        0.65      2 0.000703  0.500000
+        0.50      1 0.000352  0.000000

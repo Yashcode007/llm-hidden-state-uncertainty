@@ -1,0 +1,154 @@
+{
+  "start_time_utc": "2026-11-29T06:32:08.695335+00:00",
+  "end_time_utc": "2026-11-29T06:32:29.238789+00:00",
+  "runtime_seconds": 20.543,
+  "git_commit": "a35b6e4a25d311912d64675f2689c211877012c6",
+  "package_versions": {
+    "python": "3.11.9",
+    "torch": "2.6.0+cu124",
+    "transformers": "5.24.1",
+    "datasets": "5.2.0",
+    "accelerate": "1.16.0",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2"
+  },
+  "row_counts": {
+    "smoke_dev": 200
+  },
+  "seeds": {
+    "global": 0,
+    "main_split": 42,
+    "robustness_splits": [
+      43,
+      44
+    ],
+    "shuffle_labels": 0,
+    "bootstrap": 0,
+    "subsample": 0
+  },
+  "config": {
+    "models": {
+      "q15": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": false
+      },
+      "q15rand": {
+        "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+        "random_init": true,
+        "init_seed": 1234,
+        "labels_from": "q15"
+      },
+      "q05": {
+        "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+        "random_init": false
+      }
+    },
+    "dtype": "auto",
+    "hidden_save_dtype": "float16",
+    "batch_size": 1,
+    "max_prompt_tokens": 2048,
+    "seeds": {
+      "global": 0,
+      "main_split": 42,
+      "robustness_splits": [
+        43,
+        44
+      ],
+      "shuffle_labels": 0,
+      "bootstrap": 0,
+      "subsample": 0
+    },
+    "split_fracs": {
+      "train": 0.6,
+      "dev": 0.2,
+      "test": 0.2
+    },
+    "prompt_format": "primary",
+    "probe": {
+      "C_grid": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ],
+      "max_iter": 5000,
+      "standardize": true,
+      "class_weight": null
+    },
+    "text_baseline": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "tfidf": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_features": 50000,
+        "sublinear_tf": true
+      }
+    },
+    "metrics": {
+      "ece_bins": 15,
+      "bootstrap_resamples": 1000,
+      "coverage_targets": [
+        0.9,
+        0.8,
+        0.7,
+        0.5
+      ]
+    },
+    "within_subject": {
+      "min_n": 20,
+      "min_per_class": 3
+    },
+    "negation_keywords": [
+      "NOT",
+      "EXCEPT",
+      "LEAST",
+      "FALSE",
+      "INCORRECT"
+    ]
+  },
+  "extra": {
+    "embed_l2_norm": 177.92689514160156,
+    "chosen_format": "primary",
+    "gate": {
+      "model": "q05",
+      "primary": {
+        "prompt_format": "primary",
+        "n": 200,
+        "letter_token_ids": [
+          32,
+          33,
+          34,
+          35
+        ],
+        "mean_letter_mass": 0.9710269646646884,
+        "top1_is_letter_rate": 0.98,
+        "accuracy": 0.415,
+        "gate_passed": true,
+        "max_n_prompt_tokens": 681,
+        "p99_n_prompt_tokens": 497.61999999999944,
+        "determinism_max_abs_dlogit": 0.0,
+        "lm_head_check": {
+          "convention": "direct_lm_head",
+          "max_rel_err_direct": 0.0,
+          "max_rel_err_normed": 0.11986467469072096
+        },
+        "elapsed_seconds": 11.133,
+        "sec_per_question": 0.0557
+      },
+      "chosen_format": "primary"
+    },
+    "log_file": "C:\\Users\\shash\\OneDrive\\Desktop\\experimentations_nlp\\logs\\extract_q05_mmlu_20261129-120208.log"
+  }
+}

@@ -1,0 +1,4 @@
+2026-11-29 12:02:37 | INFO | Loading pretrained model q05 (Qwen/Qwen2.5-0.5B-Instruct, dtype=torch.bfloat16)
+2026-11-29 12:02:41 | INFO | Model q05 embed_tokens L2 norm: 177.9269
+2026-11-29 12:13:39 | INFO | Finished q05/mmlu: {'n_rows': 14042, 'hidden_shape': [14042, 25, 896], 'accuracy': 0.36526135878080046, 'mean_letter_mass': 0.96211596842902, 'min_letter_mass': 5.0925118557643145e-06, 'top1_is_letter_rate': 0.9621848739495799, 'max_n_prompt_tokens': 1044, 'p99_n_prompt_tokens': 514.0, 'elapsed_seconds': 657.107}
+2026-11-29 12:15:50 | INFO | Finished q05/arc: {'n_rows': 2577, 'hidden_shape': [2577, 25, 896], 'accuracy': 0.4152114862242918, 'mean_letter_mass': 0.9959909602751046, 'min_letter_mass': 0.9465036392211914, 'top1_is_letter_rate': 1.0, 'max_n_prompt_tokens': 241, 'p99_n_prompt_tokens': 182.23999999999978, 'elapsed_seconds': 131.138}

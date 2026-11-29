@@ -1,0 +1,10 @@
+{
+  "model": "q05",
+  "split_seed": 42,
+  "best_layer": 20,
+  "best_C": 0.001,
+  "dev_auroc": 0.6725444665227542,
+  "test_auroc": 0.6645222625466335,
+  "shuffled_best_layer_on_perm_dev": 15,
+  "shuffled_best_C": 1.0
+}

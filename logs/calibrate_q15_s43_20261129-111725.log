@@ -1,0 +1,12 @@
+2026-11-29 11:17:28 | INFO | Calibration summary: {
+  "model": "q15",
+  "split_seed": 43,
+  "n_dev": 2792,
+  "T": 5.710276736981458,
+  "dev_nll_before": 2.74503442046873,
+  "dev_nll_after": 1.0212979776416737,
+  "dev_ece_before": 0.33681402805819655,
+  "dev_ece_after": 0.07460668099097333,
+  "mmlu_accuracy_unchanged": true,
+  "mmlu_accuracy": 0.5863837060247828
+}

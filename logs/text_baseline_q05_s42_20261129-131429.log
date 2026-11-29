@@ -1,0 +1,5 @@
+2026-11-29 13:14:36 | INFO | Text baseline C=0.01 -> dev AUROC=0.6201
+2026-11-29 13:14:37 | INFO | Text baseline C=0.1 -> dev AUROC=0.6258
+2026-11-29 13:14:38 | INFO | Text baseline C=1 -> dev AUROC=0.6212
+2026-11-29 13:14:41 | INFO | Text baseline C=10 -> dev AUROC=0.5869
+2026-11-29 13:14:43 | INFO | Text baseline best_C=0.1 | dev AUROC=0.6258 | test AUROC=0.5966 | subjprior test AUROC=0.5860

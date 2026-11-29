@@ -1,0 +1,30 @@
+2026-11-29 11:59:13 | INFO | 8d category train counts={'STEM': 1807, 'humanities': 2817, 'social_sciences': 1842, 'other': 1940} -> equalized n_train=1807
+2026-11-29 11:59:52 | INFO | Text baseline C=0.01 -> dev AUROC=0.6613
+2026-11-29 11:59:52 | INFO | Text baseline C=0.1 -> dev AUROC=0.6776
+2026-11-29 11:59:52 | INFO | Text baseline C=1 -> dev AUROC=0.6713
+2026-11-29 11:59:52 | INFO | Text baseline C=10 -> dev AUROC=0.6308
+2026-11-29 12:00:22 | INFO | Text baseline C=0.01 -> dev AUROC=0.6585
+2026-11-29 12:00:22 | INFO | Text baseline C=0.1 -> dev AUROC=0.6759
+2026-11-29 12:00:22 | INFO | Text baseline C=1 -> dev AUROC=0.6928
+2026-11-29 12:00:23 | INFO | Text baseline C=10 -> dev AUROC=0.6720
+2026-11-29 12:00:46 | INFO | Text baseline C=0.01 -> dev AUROC=0.6128
+2026-11-29 12:00:46 | INFO | Text baseline C=0.1 -> dev AUROC=0.6468
+2026-11-29 12:00:46 | INFO | Text baseline C=1 -> dev AUROC=0.6540
+2026-11-29 12:00:46 | INFO | Text baseline C=10 -> dev AUROC=0.6211
+2026-11-29 12:01:11 | INFO | Text baseline C=0.01 -> dev AUROC=0.6071
+2026-11-29 12:01:11 | INFO | Text baseline C=0.1 -> dev AUROC=0.6366
+2026-11-29 12:01:11 | INFO | Text baseline C=1 -> dev AUROC=0.6494
+2026-11-29 12:01:11 | INFO | Text baseline C=10 -> dev AUROC=0.6275
+2026-11-29 12:01:12 | INFO | Saved 8d transfer_matrix (64 rows) to C:\Users\shash\OneDrive\Desktop\experimentations_nlp\results\q15
+2026-11-29 12:01:12 | INFO | ARC test verbal parse_rate=1.0000 (0 unparsed -> MMLU dev median 0.9500)
+2026-11-29 12:01:21 | INFO | 8e size-matched MMLU subsample (n=1117) category mix: {'STEM': 223, 'other': 267, 'social_sciences': 245, 'humanities': 382}
+2026-11-29 12:01:45 | INFO | Saved 8e arc_results:
+                method   train_source  n_train  layer  accuracy    auroc  auroc_lo  auroc_hi      ece    brier     aurc
+                 token           none        0    NaN  0.762232 0.803887  0.774156  0.831331 0.208256 0.213798 0.091897
+              token_ts       mmlu_dev     2792    NaN  0.762232 0.811482  0.782622  0.838501 0.084917 0.147294 0.089274
+                verbal           none        0    NaN  0.762232 0.503236  0.490693  0.517823 0.183047 0.214964 0.236577
+                 ptrue           none        0    NaN  0.762232 0.670502  0.635417  0.699923 0.411881 0.406106 0.138041
+                  text     mmlu_train     8406    NaN  0.762232 0.544752  0.504133  0.582272 0.147798 0.205100 0.207172
+            probe_mmlu     mmlu_train     8406   28.0  0.762232 0.823605  0.795718  0.847986 0.049390 0.139141 0.081402
+             probe_arc      arc_train     1117   28.0  0.762232 0.808685  0.779853  0.834568 0.047668 0.143404 0.088103
+probe_mmlu_sizematched mmlu_train_sub     1117   25.0  0.762232 0.813766  0.785747  0.839013 0.107207 0.153448 0.084639

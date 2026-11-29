@@ -1,7 +1,7 @@
 # Results Digest (Facts and Numbers Only)
 
 ## 1. Setup Actually Run
-- Models: `q15` (`Qwen/Qwen2.5-1.5B-Instruct`, 28 layers, D=1536), `q15rand` (random-init seed 1234)
+- Models: `q15` (`Qwen/Qwen2.5-1.5B-Instruct`, 28 layers, D=1536), `q15rand` (random-init seed 1234), `q05` (`Qwen/Qwen2.5-0.5B-Instruct`, 24 layers, D=896)
 - Prompt format: `primary` (dev-200 gate: letter_mass=0.9912, top1_is_letter=0.9900, `results/q15/gate.json`)
 - Probe selection (`q15` seed 42): best_layer `ℓ*=28`, best_C=`0.0001`, dev_auroc=`0.7863` (`results/q15/probe_selection_s42.json`)
 - Temperature scaling (`q15` seed 42): `T=5.6132`, dev NLL `2.6937 -> 1.0081`, dev ECE `0.3203 -> 0.0631` (`results/q15/calibration_s42.json`)
@@ -18,14 +18,14 @@
 
 ## 3. Key Tables (from `tables/*.csv`)
 ### `tab1_data_accuracy` (`tables/tab1_data_accuracy.csv`)
-| Dataset / Category | n | n_train | n_dev | n_test | acc_q15 | acc_q15rand |
-| --- | --- | --- | --- | --- | --- | --- |
-| MMLU STEM | 3018 | 1807 | 600 | 611 | 0.5190 | 0.2640 |
-| MMLU humanities | 4705 | 2817 | 936 | 952 | 0.5270 | 0.2510 |
-| MMLU social_sciences | 3077 | 1842 | 612 | 623 | 0.6890 | 0.2440 |
-| MMLU other | 3242 | 1940 | 644 | 658 | 0.6380 | 0.2680 |
-| MMLU (all) | 14042 | 8406 | 2792 | 2844 | 0.5860 | 0.2560 |
-| ARC-Challenge (test) | 1165 | 1117 | 295 | 1165 | 0.7620 | 0.2750 |
+| Dataset / Category | n | n_train | n_dev | n_test | acc_q15 | acc_q05 | acc_q15rand |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MMLU STEM | 3018 | 1807 | 600 | 611 | 0.5190 | 0.3250 | 0.2640 |
+| MMLU humanities | 4705 | 2817 | 936 | 952 | 0.5270 | 0.3240 | 0.2510 |
+| MMLU social_sciences | 3077 | 1842 | 612 | 623 | 0.6890 | 0.4230 | 0.2440 |
+| MMLU other | 3242 | 1940 | 644 | 658 | 0.6380 | 0.4070 | 0.2680 |
+| MMLU (all) | 14042 | 8406 | 2792 | 2844 | 0.5860 | 0.3650 | 0.2560 |
+| ARC-Challenge (test) | 1165 | 1117 | 295 | 1165 | 0.7620 | 0.4050 | 0.2750 |
 
 ### `tab2_main_results` (`tables/tab2_main_results.csv`)
 | Model | Method | ECE | Brier | AUROC [95% CI] | AURC | Acc@cov80 |
@@ -33,11 +33,20 @@
 | q15 | Token prob | 0.3240 | 0.3220 | 0.778 [0.762, 0.795] | 0.2050 | 0.6590 |
 | q15 | Token + TS | 0.0820 | 0.1920 | 0.783 [0.767, 0.800] | 0.2030 | 0.6540 |
 | q15 | Verbal | 0.3420 | 0.3610 | 0.517 [0.503, 0.531] | 0.5500 | 0.5970 |
+| q15 | P(True) | 0.3050 | 0.3350 | 0.670 [0.650, 0.690] | 0.2680 | 0.6110 |
 | q15 | Subject prior | 0.0230 | 0.2150 | 0.697 [0.678, 0.716] | 0.2770 | 0.6260 |
 | q15 | Text baseline | 0.0280 | 0.2120 | 0.706 [0.687, 0.726] | 0.2670 | 0.6510 |
 | q15 | Probe (ℓ*) | 0.0380 | 0.1810 | 0.796 [0.780, 0.812] | 0.1930 | 0.6580 |
 | q15 | Probe (shuffled) | 0.1860 | 0.2920 | 0.514 [0.493, 0.535] | 0.3760 | 0.5760 |
 | q15 | Probe (rand-init) | 0.0380 | 0.2160 | 0.696 [0.675, 0.716] | 0.2820 | 0.6480 |
+| q05 | Token prob | 0.2870 | 0.3110 | 0.628 [0.606, 0.649] | 0.5040 | 0.3890 |
+| q05 | Token + TS | 0.0500 | 0.2150 | 0.632 [0.610, 0.653] | 0.5000 | 0.3850 |
+| q05 | Verbal | 0.5250 | 0.5120 | 0.475 [0.456, 0.494] | 0.6780 | 0.3660 |
+| q05 | P(True) | 0.1330 | 0.2510 | 0.601 [0.579, 0.622] | 0.5600 | 0.3910 |
+| q05 | Subject prior | 0.0180 | 0.2260 | 0.586 [0.563, 0.608] | 0.5590 | 0.3870 |
+| q05 | Text baseline | 0.0170 | 0.2240 | 0.597 [0.574, 0.618] | 0.5450 | 0.3870 |
+| q05 | Probe (ℓ*) | 0.0290 | 0.2060 | 0.665 [0.643, 0.688] | 0.4780 | 0.3940 |
+| q05 | Probe (shuffled) | 0.0410 | 0.2350 | 0.497 [0.474, 0.518] | 0.6430 | 0.3560 |
 
 ### `tab3_controls_deltas` (`tables/tab3_controls_deltas.csv`)
 | Comparison | ΔAUROC [95% CI] | ΔECE [95% CI] | Significant (AUROC / ECE) |
@@ -45,6 +54,7 @@
 | probe - token | 0.017 [0.008, 0.026] | -0.286 [-0.296, -0.258] | True / True |
 | probe - token_ts | 0.013 [0.005, 0.021] | -0.044 [-0.051, -0.019] | True / True |
 | probe - verbal | 0.279 [0.258, 0.300] | -0.304 [-0.316, -0.276] | True / True |
+| probe - ptrue | 0.126 [0.105, 0.146] | -0.267 [-0.286, -0.236] | True / True |
 | probe - text | 0.090 [0.073, 0.107] | 0.011 [-0.010, 0.027] | True / False |
 | probe - probe_rand | 0.100 [0.083, 0.118] | 0.000 [-0.017, 0.023] | True / False |
 | text - token | -0.073 [-0.093, -0.053] | -0.296 [-0.308, -0.268] | True / True |
@@ -52,10 +62,12 @@
 ### `tab5_transfer` (`tables/tab5_transfer.csv`)
 | Regime | Token AUROC | Token ECE | Text AUROC | Text ECE | Probe AUROC | Probe ECE |
 | --- | --- | --- | --- | --- | --- | --- |
-| In-domain MMLU | 0.7780 | 0.3240 | 0.7060 | 0.0280 | 0.7960 | 0.0380 |
-| STEM → humanities | 0.7650 | 0.3650 | 0.5630 | 0.1860 | 0.7710 | 0.0900 |
-| humanities → STEM | 0.7470 | 0.3680 | 0.5910 | 0.1830 | 0.7030 | 0.1010 |
-| MMLU → ARC test | 0.8040 | 0.2080 | 0.5450 | 0.1480 | 0.8240 | 0.0490 |
+| In-domain MMLU | 0.778 | 0.324 | 0.706 | 0.028 | 0.7960 | 0.0380 |
+| STEM → humanities | 0.765 | 0.365 | 0.563 | 0.186 | 0.7710 | 0.0900 |
+| humanities → STEM | 0.747 | 0.368 | 0.591 | 0.183 | 0.7030 | 0.1010 |
+| MMLU → ARC test | 0.804 | 0.208 | 0.545 | 0.148 | 0.8240 | 0.0490 |
+| ARC in-domain | 0.804 | 0.208 | -- | -- | 0.8090 | 0.0480 |
+| MMLU (size-matched) → ARC | -- | -- | -- | -- | 0.8140 | 0.1070 |
 
 ### `tab6_within_subject` (`tables/tab6_within_subject.csv`)
 | Method | Pooled AUROC | Within AUROC (weighted) | Drop | Subjects |
@@ -63,11 +75,25 @@
 | Token prob | 0.7780 | 0.7300 | 0.0480 | 57 |
 | Token + TS | 0.7830 | 0.7370 | 0.0460 | 57 |
 | Verbal | 0.5170 | 0.5130 | 0.0030 | 57 |
+| P(True) | 0.6700 | 0.6570 | 0.0130 | 57 |
 | Subject prior | 0.6970 | 0.5000 | 0.1970 | 57 |
 | Text baseline | 0.7060 | 0.5640 | 0.1420 | 57 |
 | Probe (ℓ*) | 0.7960 | 0.7470 | 0.0490 | 57 |
 | Probe (shuffled) | 0.5140 | 0.5190 | -0.0050 | 57 |
 | Probe (rand-init) | 0.6960 | 0.5780 | 0.1180 | 57 |
+
+### `tab7_robustness` (`tables/tab7_robustness.csv`)
+| Method | AUROC (mean +/- std) | ECE (mean +/- std) |
+| --- | --- | --- |
+| Token prob | 0.776 +/- 0.013 | 0.331 +/- 0.007 |
+| Token + TS | 0.779 +/- 0.013 | 0.079 +/- 0.004 |
+| Verbal | 0.516 +/- 0.010 | 0.350 +/- 0.007 |
+| P(True) | 0.663 +/- 0.006 | 0.306 +/- 0.003 |
+| Subject prior | 0.691 +/- 0.009 | 0.024 +/- 0.001 |
+| Text baseline | 0.701 +/- 0.008 | 0.028 +/- 0.001 |
+| Probe (ℓ*) | 0.791 +/- 0.008 | 0.034 +/- 0.008 |
+| Probe (shuffled) | 0.493 +/- 0.030 | 0.158 +/- 0.067 |
+| Probe (rand-init) | 0.683 +/- 0.013 | 0.034 +/- 0.006 |
 
 ## 4. Analysis Highlights
 ### Confident-error catch rate (`results/q15/confident_errors_s42.csv`)
@@ -77,6 +103,7 @@
 | text | 788 | 312 | 0.3959 | 877 | 559 | 0.6374 |
 | verbal | 788 | 0 | 0.0000 | 0 | 0 | -- |
 | token_ts | 788 | 275 | 0.3490 | 983 | 662 | 0.6734 |
+| ptrue | 788 | 646 | 0.8198 | 2012 | 1025 | 0.5094 |
 
 ### Disagreement 2x2 (`results/q15/disagreement_s42.csv`)
 | token_level | probe_level | token_dev_median | probe_dev_median | n | share | n_correct | accuracy |
@@ -144,4 +171,6 @@
 - `tables/tab5_transfer.tex`
 - `tables/tab6_within_subject.csv`
 - `tables/tab6_within_subject.tex`
+- `tables/tab7_robustness.csv`
+- `tables/tab7_robustness.tex`
 - `tables/tables_meta.json`
